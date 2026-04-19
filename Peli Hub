@@ -1,0 +1,42 @@
+local Library = loadstring(game:HttpGet("https://pastebin.com/raw/vff1bQ9F"))()
+local Window = Library.CreateLib("Peli Hub", "BloodTheme")
+
+local Tab = Window:NewTab("666")
+local Section = Tab:NewSection("Main")
+
+Section:NewLabel("Scriptz")
+Section:NewButton("Redz", "Bloxfruits", function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/newredz/BloxFruits/refs/heads/main/Source.luau"))(Settings)
+end)
+
+Section:NewButton("Rc7", "Cracked", function()
+loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Rc7-remake-but-better-25181"))()
+end)
+
+Section:NewButton("c00lgui", "Hyperion", function()
+https://raw.githubusercontent.com/hyperionhax/c00lgui/refs/heads/main/CoolGui.lua
+end)
+
+Section:NewButton("1x1x1x1", "Modded", function()
+loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-1X1X1X1-GUI-MODDED-changed-the-names-and-messages-10246", true))()
+end)
+
+Section:NewButton("Rochips", "Rochips", function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/randomstring0/new/refs/heads/main/notchip.json"))()
+end)
+
+Section:NewButton("GhostHub", "Brookhaven", function()
+loadstring(game:HttpGet('https://raw.githubusercontent.com/GhostPlayer352/Test4/main/GhostHub'))()
+end)
+
+Section:NewButton("SKYLOL", "Arise crossover", function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/SKOIXLL/SKYLOLAND/refs/heads/main/Load.lua"))()
+end)
+
+Section:NewButton("Sin Dragon", "Genesis", function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/GenesisFE/Genesis/main/Obfuscations/Sin%20Dragon"))()
+end)
+
+Section:NewButton("HatsHub", "jab", function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/inkdupe/hat-scripts/refs/heads/main/updatedhathub.lua"))()
+end)
